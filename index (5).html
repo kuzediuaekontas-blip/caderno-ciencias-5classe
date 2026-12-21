@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caderno de férias: Ciências da Natureza, 1.º trimestre</title>
+<meta name="claude:search" content="Caderno de férias interactivo de Ciências da Natureza para a 5.ª classe: corpos, substâncias, propriedades, ar, pressão atmosférica, poluição e energia. O aluno responde e guarda uma folha de resultado para entregar ao professor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F8F4;--card:#FFFFFF;--ink:#1B2A22;--mute:#566A5E;--line:#D3DDD5;--leaf:#2D6A4F;--leaf-ink:#FFFFFF;--ok:#1E7B46;--bad:#B3261E;--mark:#F2C14E;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121A16;--card:#1A2520;--ink:#E7EFE9;--mute:#9BB0A3;--line:#2C3B33;--leaf:#6FCF97;--leaf-ink:#0F1C15;--ok:#6FCF97;--bad:#F2857D}}
+:root[data-theme="dark"]{--bg:#121A16;--card:#1A2520;--ink:#E7EFE9;--mute:#9BB0A3;--line:#2C3B33;--leaf:#6FCF97;--leaf-ink:#0F1C15;--ok:#6FCF97;--bad:#F2857D}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.6}
+main{max-width:620px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px;font-weight:700}
+.sub{color:var(--mute);margin:0 0 24px;font-size:16px}
+.bar{height:6px;width:64px;background:var(--mark);border-radius:3px;margin:0 0 16px}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:0 0 14px}
+h2{font-size:18px;margin:0 0 12px;font-weight:700}
+label{display:block}
+.q{margin:0 0 16px}
+.q>span,.q label span{display:block;margin:0 0 6px}
+select,input[type=text]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+.opt{display:flex;align-items:center;gap:10px;min-height:44px;margin:0}
+.opt input{width:20px;height:20px;accent-color:var(--leaf);flex:none}
+button{font:inherit;font-weight:700;background:var(--leaf);color:var(--leaf-ink);border:0;border-radius:8px;padding:12px 20px;min-height:48px;cursor:pointer}
+button.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+#err{color:var(--bad);margin:10px 0 0;min-height:1.6em}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.sheet small{color:var(--mute);display:block}
+.sheet h3{font-size:16px;margin:18px 0 6px}
+.score{font-size:40px;font-weight:700;line-height:1;margin:10px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px;table-layout:fixed}
+th,td{text-align:left;padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top;word-wrap:break-word}
+th{color:var(--mute);font-weight:400;font-size:14px}
+.sign{border-bottom:1px solid var(--mute);height:36px;margin:22px 0 4px}
+.help{color:var(--mute);font-size:15px;margin:14px 0}
+.aviso{background:var(--card);border:2px solid var(--mark);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.aviso h2{margin:0 0 8px}
+.aviso ul{margin:0;padding-left:20px}
+.aviso li{margin:0 0 6px}
+@media print{
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"]{--bg:#fff;--card:#fff;--ink:#000;--mute:#444;--line:#999;--ok:#1E7B46;--bad:#B3261E}
+body{background:#fff;color:#000}
+.noprint{display:none!important}
+.sheet{border:0;padding:0}
+main{padding:0}
+}
+</style>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<main>
+<div id="work">
+<div class="bar"></div>
+<p class="sub" style="margin:0 0 2px;font-weight:700;color:var(--ink)">Colégio Terciana Santana</p>
+<p class="sub" style="margin:0 0 16px">Professor de Ciências da Natureza: Salomão Adriano Kacula</p>
+<h1>Caderno de férias</h1>
+<p class="sub" style="margin-bottom:4px">Ciências da Natureza · 5.ª classe · 1.º trimestre</p>
+<aside class="aviso" aria-label="Aviso"><h2>Aviso</h2><ul>
+<li>Vale 50 pontos: cada pergunta de verdadeiro ou falso vale meio ponto e as outras valem 1.</li>
+<li>São 60 perguntas. Faz um tema de cada vez ao longo das duas semanas.</li>
+<li>As respostas ficam guardadas só neste telemóvel e neste navegador. Se mudares de telemóvel, perdes as respostas. O professor não as recebe: só recebe a folha de resultado.</li>
+<li>No fim, toca em Guardar tarefa e guarda a folha como PDF ou imprime-a. Se a imprimires, cola o desenho e pede ao encarregado de educação que assine. Entrega ao professor quando as aulas começarem.</li>
+<li>Abre o link no Chrome ou no Safari, e não dentro do WhatsApp ou de outra aplicação: aí as respostas guardadas e a impressão nem sempre funcionam. Usa sempre o mesmo navegador, porque cada um guarda as respostas à parte.</li>
+<li>Se o telemóvel for partilhado, toca em Limpar respostas antes de outro aluno começar.</li>
+</ul></aside>
+<section>
+<label for="nome"><h2>Nome do aluno</h2></label>
+<input type="text" id="nome" maxlength="40" autocomplete="off">
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px">
+<div><label for="classe"><h2>Classe</h2></label><input type="text" id="classe" maxlength="10" value="5.ª" autocomplete="off"></div>
+<div><label for="turma"><h2>Turma</h2></label><input type="text" id="turma" maxlength="10" autocomplete="off"></div>
+</div>
+</section>
+<div id="qs"></div>
+<section>
+<h2>Tarefa para fazer em casa</h2>
+<p style="margin:0 0 10px">Escolhe cinco objectos da tua casa. Desenha-os no caderno e escreve, para cada um, a substância de que é feito e o seu estado (sólido, líquido ou gasoso). Cola ou agrafa o desenho à folha de resultado.</p>
+<label class="opt"><input type="checkbox" id="home">Já fiz o desenho</label>
+</section>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button onclick="save()">Guardar tarefa</button><button class="alt" onclick="clr(this)">Limpar respostas</button></div>
+<p id="err" aria-live="polite"></p>
+</div>
+<div id="sheetwrap" aria-live="polite"></div>
+</main>
+<script>
+var S=[{"t": "1.1 Noção de corpo e de substância", "q": [{"k": "mc", "p": "Chamamos corpo a:", "o": ["Uma porção limitada de matéria", "Um som que ouvimos", "Uma ideia"], "a": 0}, {"k": "mc", "p": "A substância é:", "o": ["O material de que um corpo é feito", "A forma de um corpo", "O tamanho de um corpo"], "a": 0}, {"k": "mc", "p": "Uma mesa de madeira é feita da substância:", "o": ["Madeira", "Vidro", "Água"], "a": 0}, {"k": "sl", "p": "Uma pedra é:", "o": ["Corpo", "Substância"], "a": 0}, {"k": "sl", "p": "O ferro é:", "o": ["Corpo", "Substância"], "a": 1}, {"k": "sl", "p": "Uma cadeira é:", "o": ["Corpo", "Substância"], "a": 0}, {"k": "tf", "p": "O vidro é uma substância.", "a": "v"}, {"k": "tf", "p": "Um livro é um corpo.", "a": "v"}, {"k": "tf", "p": "Um copo só pode ser feito de vidro.", "a": "f"}, {"k": "tf", "p": "Corpos diferentes podem ser feitos da mesma substância.", "a": "v"}]}, {"t": "1.2 As propriedades dos corpos", "q": [{"k": "mc", "p": "A massa de um corpo mede-se com:", "o": ["A balança", "O termómetro", "O relógio"], "a": 0}, {"k": "mc", "p": "O espaço que um corpo ocupa chama-se:", "o": ["Volume", "Massa", "Temperatura"], "a": 0}, {"k": "mc", "p": "Um corpo elástico é o que:", "o": ["Volta à forma inicial depois de esticado", "Parte-se facilmente", "Nunca muda de forma"], "a": 0}, {"k": "mc", "p": "Quando aquecemos uma barra de metal, ela:", "o": ["Dilata-se", "Desaparece", "Transforma-se em madeira"], "a": 0}, {"k": "sl", "p": "A água da chuva está no estado:", "o": ["Sólido", "Líquido", "Gasoso"], "a": 1}, {"k": "sl", "p": "Uma pedra está no estado:", "o": ["Sólido", "Líquido", "Gasoso"], "a": 0}, {"k": "sl", "p": "O ar está no estado:", "o": ["Sólido", "Líquido", "Gasoso"], "a": 2}, {"k": "tf", "p": "Os líquidos tomam a forma do recipiente.", "a": "v"}, {"k": "tf", "p": "Os sólidos não têm forma própria.", "a": "f"}, {"k": "tf", "p": "Dois corpos podem ocupar o mesmo lugar ao mesmo tempo.", "a": "f"}]}, {"t": "2.1 O ar na natureza", "q": [{"k": "mc", "p": "A camada de ar que envolve a Terra chama-se:", "o": ["Atmosfera", "Hidrosfera", "Litosfera"], "a": 0}, {"k": "mc", "p": "O gás em maior quantidade no ar é o:", "o": ["Azoto", "Oxigénio", "Dióxido de carbono"], "a": 0}, {"k": "mc", "p": "O ar é:", "o": ["Uma mistura de gases", "Um líquido", "Um só gás"], "a": 0}, {"k": "sl", "p": "Gás que usamos na respiração:", "o": ["Oxigénio", "Azoto", "Dióxido de carbono"], "a": 0}, {"k": "sl", "p": "Gás que as plantas usam para produzir alimento:", "o": ["Oxigénio", "Azoto", "Dióxido de carbono"], "a": 2}, {"k": "sl", "p": "Gás que ocupa cerca de 78% do ar:", "o": ["Oxigénio", "Azoto", "Dióxido de carbono"], "a": 1}, {"k": "tf", "p": "O ar ocupa espaço.", "a": "v"}, {"k": "tf", "p": "O ar não tem massa.", "a": "f"}, {"k": "tf", "p": "O oxigénio é necessário para haver combustão.", "a": "v"}, {"k": "tf", "p": "O ar tem vapor de água.", "a": "v"}]}, {"t": "2.2 A pressão atmosférica", "q": [{"k": "mc", "p": "A pressão atmosférica é:", "o": ["A força que o ar exerce sobre os corpos", "O calor do Sol", "A água das nuvens"], "a": 0}, {"k": "mc", "p": "O instrumento que mede a pressão atmosférica é o:", "o": ["Barómetro", "Termómetro", "Microscópio"], "a": 0}, {"k": "mc", "p": "Quando subimos uma montanha, a pressão atmosférica:", "o": ["Diminui", "Aumenta", "Não muda"], "a": 0}, {"k": "mc", "p": "Ao nível do mar, comparada com o alto de uma montanha, a pressão é:", "o": ["Maior", "Menor", "Nula"], "a": 0}, {"k": "mc", "p": "Quando bebemos por uma palhinha, o líquido sobe com a ajuda:", "o": ["Da pressão atmosférica", "Da luz", "Do som"], "a": 0}, {"k": "mc", "p": "Uma descida rápida da pressão atmosférica costuma indicar:", "o": ["Mau tempo", "Céu limpo por muitos dias", "Que o ar desapareceu"], "a": 0}, {"k": "mc", "p": "A pressão atmosférica varia com:", "o": ["A altitude", "A cor do céu", "O nome do lugar"], "a": 0}, {"k": "tf", "p": "O ar exerce pressão em todas as direcções.", "a": "v"}, {"k": "tf", "p": "O barómetro mede a temperatura.", "a": "f"}, {"k": "tf", "p": "A pressão atmosférica é igual em todos os lugares.", "a": "f"}]}, {"t": "2.3 A poluição atmosférica", "q": [{"k": "mc", "p": "A poluição atmosférica é:", "o": ["A presença de substâncias nocivas no ar", "A queda da chuva", "O movimento do vento"], "a": 0}, {"k": "mc", "p": "Qual destas acções polui o ar?", "o": ["Queimar lixo", "Plantar árvores", "Andar a pé"], "a": 0}, {"k": "mc", "p": "Uma consequência da poluição do ar é:", "o": ["Doenças respiratórias", "Ar mais puro", "Melhor saúde"], "a": 0}, {"k": "mc", "p": "Para reduzir a poluição do ar devemos:", "o": ["Evitar queimadas", "Queimar pneus", "Cortar as árvores"], "a": 0}, {"k": "sl", "p": "O fumo das fábricas polui o ar?", "o": ["Sim", "Não"], "a": 0}, {"k": "sl", "p": "Andar de bicicleta liberta fumo?", "o": ["Sim", "Não"], "a": 1}, {"k": "sl", "p": "As queimadas poluem o ar?", "o": ["Sim", "Não"], "a": 0}, {"k": "tf", "p": "O fumo dos carros polui o ar.", "a": "v"}, {"k": "tf", "p": "As árvores ajudam a melhorar o ar.", "a": "v"}, {"k": "tf", "p": "A poluição do ar não faz mal aos animais.", "a": "f"}]}, {"t": "3.1 Noção geral de energia", "q": [{"k": "mc", "p": "A energia é necessária para:", "o": ["Realizar trabalho e produzir transformações", "Deixar tudo parado", "Apenas enfeitar"], "a": 0}, {"k": "mc", "p": "A principal fonte de energia da Terra é:", "o": ["O Sol", "A Lua", "A pedra"], "a": 0}, {"k": "mc", "p": "O nosso corpo obtém energia:", "o": ["Dos alimentos", "Do sono apenas", "Da roupa"], "a": 0}, {"k": "mc", "p": "Qual destas é uma fonte de energia renovável?", "o": ["Vento", "Petróleo", "Carvão"], "a": 0}, {"k": "sl", "p": "Uma lâmpada acesa dá sobretudo energia:", "o": ["Luminosa", "Sonora", "Térmica"], "a": 0}, {"k": "sl", "p": "Um tambor a tocar produz energia:", "o": ["Luminosa", "Sonora", "Térmica"], "a": 1}, {"k": "sl", "p": "Uma fogueira aquece-nos com energia:", "o": ["Luminosa", "Sonora", "Térmica"], "a": 2}, {"k": "tf", "p": "Para nos movermos precisamos de energia.", "a": "v"}, {"k": "tf", "p": "A gasolina é uma fonte de energia.", "a": "v"}, {"k": "tf", "p": "O Sol não nos fornece energia.", "a": "f"}]}];
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function build(){
+var host=document.getElementById('qs');
+S.forEach(function(sec,si){
+var s=document.createElement('section');s.appendChild(mk('h2','',sec.t));
+sec.q.forEach(function(q,qi){
+var id=si+'_'+qi,d=mk('div','q');
+if(q.k==='sl'){
+var l=document.createElement('label');l.htmlFor='s'+id;l.appendChild(mk('span','',q.p));d.appendChild(l);
+var sl=document.createElement('select');sl.id='s'+id;
+var o0=mk('option','','Escolhe...');o0.value='';sl.appendChild(o0);
+q.o.forEach(function(x,i){var o=mk('option','',x);o.value=i;sl.appendChild(o)});
+d.appendChild(sl);
+}else{
+d.appendChild(mk('span','',q.p));
+var g=mk('div');g.setAttribute('role','radiogroup');g.setAttribute('aria-label',q.p);
+var labs=q.k==='tf'?['Verdadeiro','Falso']:q.o,vals=q.k==='tf'?['v','f']:q.o.map(function(x,i){return String(i)});
+var rot=q.k==='tf'?0:+'120201021210012'[(qi+si*4)%15]%labs.length;
+labs=labs.slice(rot).concat(labs.slice(0,rot));vals=vals.slice(rot).concat(vals.slice(0,rot));
+labs.forEach(function(x,i){
+var lb=mk('label','opt'),r=document.createElement('input');
+r.type='radio';r.name='r'+id;r.value=vals[i];lb.appendChild(r);lb.appendChild(document.createTextNode(x));g.appendChild(lb);
+});
+d.appendChild(g);
+}
+s.appendChild(d);
+});
+host.appendChild(s);
+});
+}
+function get(si,qi){
+var id=si+'_'+qi,q=S[si].q[qi];
+if(q.k==='sl')return document.getElementById('s'+id).value;
+var r=document.querySelector('input[name="r'+id+'"]:checked');return r?r.value:'';
+}
+function sv(){try{var o={n:document.getElementById('nome').value,c:document.getElementById('classe').value,t:document.getElementById('turma').value,h:document.getElementById('home').checked,a:{}};S.forEach(function(sec,si){sec.q.forEach(function(q,qi){o.a[si+'_'+qi]=get(si,qi)})});localStorage.setItem('cf5',JSON.stringify(o))}catch(e){}}
+function ld(){try{var o=JSON.parse(localStorage.getItem('cf5')||'null');if(!o)return;document.getElementById('nome').value=o.n||'';document.getElementById('classe').value=o.c||'5.ª';document.getElementById('turma').value=o.t||'';document.getElementById('home').checked=!!o.h;S.forEach(function(sec,si){sec.q.forEach(function(q,qi){var id=si+'_'+qi,v=o.a[id];if(v===undefined||v==='')return;if(q.k==='sl'){document.getElementById('s'+id).value=v}else{var r=document.querySelector('input[name="r'+id+'"][value="'+v+'"]');if(r)r.checked=true}})})}catch(e){}}
+function clr(b){if(b.dataset.s!=='1'){b.dataset.s='1';b.textContent='Toca outra vez para apagar tudo';return}
+try{localStorage.removeItem('cf5')}catch(e){}
+document.querySelectorAll('input[type=radio]').forEach(function(r){r.checked=false});
+document.querySelectorAll('select').forEach(function(x){x.value=''});
+document.getElementById('nome').value='';document.getElementById('turma').value='';document.getElementById('classe').value='5.ª';document.getElementById('home').checked=false;
+b.dataset.s='';b.textContent='Limpar respostas';window.scrollTo(0,0)}
+function prev(c){var o=document.getElementById('prev');if(o)o.remove();var d=mk('div','noprint');d.id='prev';d.appendChild(mk('p','help','Se a imagem não descarregou, mantém o dedo (ou clica com o botão direito) sobre ela e escolhe Guardar imagem.'));var im=new Image();im.src=c.toDataURL('image/png');im.alt='Folha de resultado';im.style.cssText='width:100%;border:1px solid var(--line);border-radius:10px';d.appendChild(im);document.getElementById('sheetwrap').appendChild(d)}
+function exp(card,nome,tipo,btn){
+var t0=btn.textContent;btn.textContent='A preparar...';btn.disabled=true;
+var root=document.documentElement,old=root.getAttribute('data-theme');root.setAttribute('data-theme','light');
+var done=function(){if(old===null)root.removeAttribute('data-theme');else root.setAttribute('data-theme',old);btn.textContent=t0;btn.disabled=false};
+var fail=function(){done();btn.textContent='Não deu. Tenta outra vez';setTimeout(function(){btn.textContent=t0},2500)};
+if(typeof html2canvas==='undefined'||(tipo==='pdf'&&!window.jspdf)){fail();return}
+var nm=nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9]+/g,'_');
+html2canvas(card,{scale:2,backgroundColor:'#ffffff'}).then(function(c){
+done();
+if(tipo==='png'){
+var a=document.createElement('a');a.download='folha-resultado-'+nm+'.png';a.href=c.toDataURL('image/png');document.body.appendChild(a);a.click();a.remove();prev(c);
+}else{
+var J=window.jspdf.jsPDF,d=new J('p','mm','a4'),W=190,pw=c.width,ph=Math.floor(277*pw/W),y=0,first=true;
+while(y<c.height){var h=Math.min(ph,c.height-y),s=document.createElement('canvas');s.width=pw;s.height=h;s.getContext('2d').drawImage(c,0,y,pw,h,0,0,pw,h);if(!first)d.addPage();d.addImage(s.toDataURL('image/jpeg',0.92),'JPEG',10,10,W,h*W/pw);first=false;y+=h}
+d.save('folha-resultado-'+nm+'.pdf');
+}
+}).catch(fail);
+}
+function pt(q){return q.k==='tf'?0.5:1}
+function shown(q,v){return q.k==='tf'?(v==='v'?'Verdadeiro':'Falso'):q.o[+v]}
+function code(s){var h=7;for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))%2176782336}return h.toString(36).toUpperCase().padStart(6,'0')}
+function tbl(heads){var t=document.createElement('table'),r=document.createElement('tr');heads.forEach(function(x){r.appendChild(mk('th','',x))});t.appendChild(r);return t}
+function row(t,cells){var r=document.createElement('tr');cells.forEach(function(x){r.appendChild(mk('td','',x))});t.appendChild(r)}
+function save(){
+var err=document.getElementById('err');err.textContent='';
+var nome=document.getElementById('nome').value.trim();
+var classe=document.getElementById('classe').value.trim(),turma=document.getElementById('turma').value.trim();
+if(!nome){err.textContent='Escreve o nome do aluno primeiro.';return}
+if(!classe||!turma){err.textContent='Escreve a classe e a turma.';return}
+var missing=0;
+S.forEach(function(sec,si){sec.q.forEach(function(q,qi){if(!get(si,qi))missing++})});
+if(missing){err.textContent='Faltam '+missing+' pergunta'+(missing>1?'s':'')+' por responder.';return}
+var total=0,all=0,seq=nome,secRows=[],wrong=[];
+S.forEach(function(sec,si){
+var p=0,max=0;
+sec.q.forEach(function(q,qi){
+var v=get(si,qi);seq+=v;all+=pt(q);max+=pt(q);
+if(v===String(q.a)){p+=pt(q);total+=pt(q)}else{wrong.push([sec.t.split(' ')[0]+' '+q.p,shown(q,String(q.a))])}
+});
+secRows.push([sec.t,p+' de '+max]);
+});
+var home=document.getElementById('home').checked;
+var data=new Date().toLocaleDateString('pt-PT');
+seq+=classe+turma+total+data;
+var w=document.getElementById('sheetwrap');w.innerHTML='';
+document.getElementById('work').style.display='none';
+var card=mk('div','sheet');
+card.appendChild(mk('small','','Colégio Terciana Santana · Ensino Primário'));card.appendChild(mk('small','','Professor de Ciências da Natureza: Salomão Adriano Kacula'));
+card.appendChild(mk('h1','','Folha de resultado'));
+card.appendChild(mk('small','','Caderno de férias · Ciências da Natureza · 5.ª classe · 1.º trimestre'));
+var info=mk('p');info.style.cssText='display:flex;justify-content:space-between;gap:8px;margin:14px 0 0';
+info.appendChild(mk('span','','Aluno: '+nome));info.appendChild(mk('span','',data));
+card.appendChild(info);card.appendChild(mk('p','','Classe: '+classe+' · Turma: '+turma));
+card.appendChild(mk('div','score',total+' de '+all));
+var t1=tbl(['Tema','Pontos']);secRows.forEach(function(r){row(t1,r)});card.appendChild(t1);
+card.appendChild(mk('h3','','A rever'));
+if(wrong.length){var t2=tbl(['Pergunta','Resposta certa']);wrong.forEach(function(r){row(t2,r)});card.appendChild(t2)}
+else{card.appendChild(mk('p','','Sem erros. Parabéns!'))}
+card.appendChild(mk('p','','Desenho feito: '+(home?'Sim':'Não')));
+card.appendChild(mk('small','','Código de verificação: '+code(seq)));
+card.appendChild(mk('div','sign'));
+card.appendChild(mk('small','','Assinatura do encarregado de educação'));
+w.appendChild(card);
+w.appendChild(mk('p','help noprint','Guarda a folha como PDF ou imprime-a. Se nenhuma das duas funcionar, tira capturas de ecrã. Entrega ao professor quando as aulas começarem, com o desenho colado se a imprimiste.'));
+var bar=mk('div','noprint');bar.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+var pb=mk('button','noprint','Imprimir folha');pb.onclick=function(){window.print()};bar.appendChild(pb);
+var bp=mk('button','noprint','Guardar como PDF');bp.onclick=function(){exp(card,nome,'pdf',bp)};bar.appendChild(bp);
+var b=mk('button','alt noprint','Voltar e refazer');
+b.onclick=function(){w.innerHTML='';document.getElementById('work').style.display='block';window.scrollTo(0,0)};
+bar.appendChild(b);w.appendChild(bar);
+window.scrollTo(0,0);
+}
+build();ld();
+document.addEventListener('change',function(){document.getElementById('err').textContent='';sv()});document.addEventListener('input',sv);
+</script>
+</body>
+</html>
